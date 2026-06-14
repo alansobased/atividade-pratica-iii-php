@@ -1,0 +1,19 @@
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+    transition: all 0.2s ease;
+    color: #374151;
+}
+
+.nav-item:hover {
+    background-color: #f3f4f6;
+}
+
+.heart-icon {
+    transition: all 0.2s ease;
+}
